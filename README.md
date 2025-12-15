@@ -1,5 +1,9 @@
 # Elysia with Bun runtime
 
+## Bun Installation
+
+[https://bun.com/docs/installation](https://bun.com/docs/installation)
+
 ## Getting Started
 To get started with this template, simply paste this command into your terminal:
 ```bash

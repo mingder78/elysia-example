@@ -1,11 +1,13 @@
 {
   "name": "elysia-example",
-  "version": "1.0.50",
+  "version": "0.0.1",
+  "license": "MIT",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "bunx playwright test",
     "dev": "bun run --watch src/index.ts"
   },
   "dependencies": {
+    "@playwright/test": "^1.57.0",
     "elysia": "latest"
   },
   "devDependencies": {
